@@ -1,0 +1,8 @@
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Weekly cache warm (data comes from harvester via POST normally)
+[[scheduled.functions]]
+  function = "lcrefresh"
+  cron = "0 3 * * 1"
